@@ -1,0 +1,12 @@
+D:\RustProjects\dutch_calc\target\debug\deps\ecolor-1ef4b0f19287ca86.d: D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\lib.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\color32.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva_gamma.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\rgba.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hex_color_runtime.rs
+
+D:\RustProjects\dutch_calc\target\debug\deps\libecolor-1ef4b0f19287ca86.rlib: D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\lib.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\color32.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva_gamma.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\rgba.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hex_color_runtime.rs
+
+D:\RustProjects\dutch_calc\target\debug\deps\libecolor-1ef4b0f19287ca86.rmeta: D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\lib.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\color32.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva_gamma.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\rgba.rs D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hex_color_runtime.rs
+
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\lib.rs:
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\color32.rs:
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva_gamma.rs:
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hsva.rs:
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\rgba.rs:
+D:\Rust\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ecolor-0.33.3\src\hex_color_runtime.rs:
